@@ -113,5 +113,5 @@ If the verified private `derived/analysis_objects.rds` already exists, scripts 0
 
 ## Version and verification
 
-Author review is required before public release, particularly to confirm that the supplied November table script reflects the final insulin row and its denominator. No analyses have been rerun and no numerical equivalence with the final submitted tables/figures has been established from this code-only archive. No patient-level records or generated output files are distributed.
+1.0.0
 
